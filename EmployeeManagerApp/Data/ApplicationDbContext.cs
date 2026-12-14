@@ -5,6 +5,7 @@ namespace EmployeeManagerApp.Data
 {
     public class ApplicationDbContext : DbContext
     {
+        public DbSet<Equipment> Equipment { get; set; } = default!;
         public ApplicationDbContext(
             DbContextOptions<ApplicationDbContext> options)
             : base(options)
